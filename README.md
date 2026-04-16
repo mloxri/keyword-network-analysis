@@ -82,8 +82,7 @@ This type of analysis is commonly used in:
 ---
 
 ## How to Run
-
-1. Clone this repository:
-```bash
-git clone https://github.com/yourusername/keyword-network-analysis.git
-cd keyword-network-analysis
+1. Clone this repository  
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
